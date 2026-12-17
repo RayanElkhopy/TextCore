@@ -1,8 +1,8 @@
-# AlgoCore — Topic 18: Compression of Arabic Text
+# TextCore — Topic 18: Compression of Arabic Text
 
 Team: Rayan Ibrahim Hossny Hussein Elkhopy; Anas Mohamed Atia Elshawadfy Amer; Yousef Mohamed Ibrahim Taha Amer.
 
-**Status:** Updated package with executable source and the team-supplied Google Colab result archive dated 17 December 2026. Topic approval, team size approval, independent review of interpretations are pending. Code and experimental outputs are hosted at https://github.com/RayanElkhopy/AlgoCore.
+**Status:** Updated package with executable source and the team-supplied Google Colab result archive dated 17 December 2026. The team reports instructor approval for Topic 18 and a team of three. Independent review of interpretations remains recommended. Code and experimental outputs are hosted at https://github.com/RayanElkhopy/AlgoCore.
 
 ## Reproduce
 On Linux or Google Colab, install C++17 g++, zlib headers, libbz2 runtime, Python 3, pandas, matplotlib, scipy, and Arabic gettext software catalogs.
