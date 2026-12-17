@@ -1,0 +1,55 @@
+Input distribution (bytes):
+             min   median     max     sum
+variant                                 
+ar         3904  16401.0  139299  714831
+ar_nodiac  3890  16179.0  138795  708035
+en         2374  11312.0   99979  496064
+Compression ratios (median):
+ algorithm     BZIP2   DEFLATE       RLE
+language                               
+ar         0.256931  0.296945  1.990263
+ar_nodiac  0.255735  0.296191  1.990187
+en         0.359735  0.360389  1.948654
+Arabic time and throughput:
+               ratio  compress_us  decompress_us  throughput_mb_s
+algorithm                                                       
+BZIP2      0.256931     2637.620        336.550         5.822784
+DEFLATE    0.296945      481.584         65.269        19.486409
+RLE        1.990263       39.368         55.997       410.321981
+Paired diacritics deltas:
+            ratio_delta  output_delta
+algorithm                           
+BZIP2        -0.002472         -64.0
+DEFLATE      -0.001741         -62.0
+RLE          -0.000109        -260.0
+Arabic within-instance IQR and descriptive log-log slope:
+   algorithm  median_iqr_us     slope
+0     BZIP2       151.4735  0.726696
+1   DEFLATE        53.1865  1.156217
+2       RLE         3.4065  1.020207
+Small, middle, large Arabic examples:
+ algorithm                         BZIP2  DEFLATE     RLE
+instance             input_bytes                        
+subdomain_parser__ar 3904          1222     1352    7690
+systemd__ar          16401         2474     2822   32778
+binutils__ar         139299       27617    34626  257742
+Paired Wilcoxon tests with Holm correction:
+  language      metric     a       b  paired_n  p_unadjusted   p_holm
+       ar       ratio BZIP2 DEFLATE        25  5.960464e-08 0.000001
+       ar       ratio   RLE DEFLATE        25  5.960464e-08 0.000001
+       ar       ratio BZIP2     RLE        25  5.960464e-08 0.000001
+       ar compress_us BZIP2 DEFLATE        25  5.960464e-08 0.000001
+       ar compress_us   RLE DEFLATE        25  5.960464e-08 0.000001
+       ar compress_us BZIP2     RLE        25  5.960464e-08 0.000001
+ar_nodiac       ratio BZIP2 DEFLATE        25  5.960464e-08 0.000001
+ar_nodiac       ratio   RLE DEFLATE        25  5.960464e-08 0.000001
+ar_nodiac       ratio BZIP2     RLE        25  5.960464e-08 0.000001
+ar_nodiac compress_us BZIP2 DEFLATE        25  5.960464e-08 0.000001
+ar_nodiac compress_us   RLE DEFLATE        25  5.960464e-08 0.000001
+ar_nodiac compress_us BZIP2     RLE        25  5.960464e-08 0.000001
+       en       ratio   RLE DEFLATE        25  5.960464e-08 0.000001
+       en       ratio BZIP2     RLE        25  5.960464e-08 0.000001
+       en compress_us BZIP2 DEFLATE        25  5.960464e-08 0.000001
+       en compress_us   RLE DEFLATE        25  5.960464e-08 0.000001
+       en compress_us BZIP2     RLE        25  5.960464e-08 0.000001
+       en       ratio BZIP2 DEFLATE        25  5.782062e-01 0.578206

@@ -1,0 +1,7 @@
+corpus/
+benchmark
+__pycache__/
+*.aux
+*.out
+*.log
+.ipynb_checkpoints/
